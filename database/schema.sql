@@ -147,3 +147,4 @@ CREATE TABLE IF NOT EXISTS appointments (
 );
 
 CREATE INDEX IF NOT EXISTS idx_appointments_time ON appointments(patient_id, appointment_time ASC);
+

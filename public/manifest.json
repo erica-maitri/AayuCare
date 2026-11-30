@@ -1,0 +1,19 @@
+{
+  "name": "AayuCare — Smart Elderly Health & Medication Hub",
+  "short_name": "AayuCare",
+  "description": "Smart Elderly Health & Medication Management Platform with real-time Drug Conflict Matrix, Tri-Role Care, and Bilingual Speech Assistance.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#059669",
+  "orientation": "portrait-primary",
+  "categories": ["medical", "health", "lifestyle"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
